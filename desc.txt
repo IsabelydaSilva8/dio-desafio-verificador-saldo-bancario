@@ -1,0 +1,18 @@
+Desafio
+  Em um banco digital, o sistema de auditoria precisa revisar uma sequencia de operacoes feitas por um caixa automatico.
+Cada operacao pode ser um deposito, um saque ou um valor invalido. Como a equipe quer um verificador simples para treinar novos
+  programadores, voce deve criar um programa que percorra todas as operacoes e decida o resultado final da conta.
+
+  Implemente uma solucao que leia a quantidade de operacoes e, em seguida, processe cada valor inteiro informado. Valores positivos 
+representam depositos, valores negativos representam saques e o valor zero representa uma operacao invalida, que deve ser ignorada. 
+O saldo inicial da conta e 0. Se em qualquer momento um saque fizer o saldo ficar negativo, o programa deve interromper o 
+processamento imediatamente e exibir saldo insuficiente. Caso contrario, ao final, exiba saldo X, em que X e o saldo final. 
+Esse desafio exige o uso de condicionais para classificar cada operacao e de laco para percorrer a lista de valores.
+
+Entrada
+  A primeira linha contem um inteiro N, indicando a quantidade de operacoes. As N linhas seguintes contem um inteiro cada, representando
+uma operacao bancaria. Os valores devem ser processados na ordem em que aparecem.
+
+Saída
+  Se algum saque tornar o saldo negativo, imprima exatamente saldo insuficiente. Caso isso nao aconteca, imprima exatamente saldo X,
+onde X e o saldo final apos processar todas as operacoes validas.
