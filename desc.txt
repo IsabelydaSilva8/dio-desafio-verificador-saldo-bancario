@@ -1,4 +1,4 @@
-Desafio
+Desafio main.py
   Em um banco digital, o sistema de auditoria precisa revisar uma sequencia de operacoes feitas por um caixa automatico.
 Cada operacao pode ser um deposito, um saque ou um valor invalido. Como a equipe quer um verificador simples para treinar novos
   programadores, voce deve criar um programa que percorra todas as operacoes e decida o resultado final da conta.
@@ -16,3 +16,15 @@ uma operacao bancaria. Os valores devem ser processados na ordem em que aparecem
 Saída
   Se algum saque tornar o saldo negativo, imprima exatamente saldo insuficiente. Caso isso nao aconteca, imprima exatamente saldo X,
 onde X e o saldo final apos processar todas as operacoes validas.
+
+
+Desafio verificacao_antifraude.py
+Em um banco digital, o sistema antifraude faz uma verificacao simples antes de liberar um cartao virtual para compras. Durante um turno, um analista recebe uma sequencia de codigos de operacoes e precisa identificar rapidamente se a conta deve ser liberada, revisada ou bloqueada. Para treinar novos desenvolvedores, a equipe criou uma versao reduzida dessa regra, baseada apenas na contagem de operacoes suspeitas.
+
+Voce deve ler uma lista de codigos inteiros e contar quantos deles sao suspeitos. Um codigo e suspeito se for negativo ou se for multiplo de 7. Ao final, aplique a regra: se nao houver operacoes suspeitas, a resposta deve ser LIBERAR; se houver de 1 a 2 suspeitas, a resposta deve ser REVISAR; se houver 3 ou mais suspeitas, a resposta deve ser BLOQUEAR. O problema deve ser resolvido com leitura da entrada, uso de condicionais e um laco para analisar todos os codigos. Cada codigo deve ser avaliado de forma independente, mesmo que um mesmo valor atenda as duas condicoes; nesse caso, ele conta apenas uma vez como suspeito.
+
+Entrada
+A primeira linha contem um inteiro N, indicando a quantidade de codigos. A segunda linha contem N inteiros separados por espaco, representando os codigos das operacoes.
+
+Saída
+Exiba uma unica string: LIBERAR, REVISAR ou BLOQUEAR, de acordo com a quantidade de codigos suspeitos encontrada.
